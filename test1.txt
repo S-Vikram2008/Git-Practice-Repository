@@ -1,5 +1,0 @@
-This is a sample test file 1
-Appending the line to test file 1 
-This is a third line added to test file 1
-This is a fourth experimental file for validation branch
-This is a fifth experimental file for validation branch
